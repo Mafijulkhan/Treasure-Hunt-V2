@@ -435,14 +435,17 @@
     } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 
     // ============ এখানে আপনার একই Firebase Config বসান ============
-    const firebaseConfig = {
-      apiKey: "YOUR_FIREBASE_API_KEY",
-      authDomain: "YOUR_PROJECT.firebaseapp.com",
-      projectId: "YOUR_PROJECT_ID",
-      storageBucket: "YOUR_PROJECT.firebasestorage.app",
-      messagingSenderId: "YOUR_SENDER_ID",
-      appId: "YOUR_APP_ID"
-    };
+    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDmJRljKYr8GZIyhxU0VdvmCftFd2e6jWU",
+  authDomain: "treasure-hunt-game-2386f.firebaseapp.com",
+  databaseURL: "https://treasure-hunt-game-2386f-default-rtdb.firebaseio.com",
+  projectId: "treasure-hunt-game-2386f",
+  storageBucket: "treasure-hunt-game-2386f.firebasestorage.app",
+  messagingSenderId: "112628253650",
+  appId: "1:112628253650:web:563fcff8e85c9fa65bfe0b",
+  measurementId: "G-DV1SFS7B05"
+};
     // ===============================================================
 
     const app = initializeApp(firebaseConfig);
